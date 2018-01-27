@@ -2,7 +2,7 @@
 
 ![prodos-2 4-splash-e1473910057751](https://user-images.githubusercontent.com/2664009/35465317-6c8b8540-02fb-11e8-877f-20097cba3a1e.png)
 
-New version: ProDOS 2.4.2 is available here.
+*New version: [[ProDOS 2.4.2]] is available here.*
 
 Today, the 30-year anniversary of the Apple IIGS, a new version of the ProDOS operating system has been released.
 
