@@ -2,7 +2,7 @@
 
 ![prodos-2-4-1-1024x654](https://user-images.githubusercontent.com/2664009/35465971-398a4f32-0300-11e8-8085-f5b22acbbc20.png)
 
-New version: ProDOS 2.4.2 is available here.
+*New version: [[ProDOS 2.4.2]] is available here.*
 
 ProDOS 2.4.1 adds several improvements and bug fixes to [[ProDOS 2.4]].
 
