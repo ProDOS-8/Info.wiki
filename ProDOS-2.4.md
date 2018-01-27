@@ -96,7 +96,7 @@ The 140k 5.25″ disk image of ProDOS 2.4 disk also includes these useful utilit
 
 ### Download ###
 
-140k ProDOS 2.4 disk image: prodos_2_4-dsk
+140k ProDOS 2.4 disk image: [prodos_2_4-dsk](https://github.com/ProDOS-8/Info/releases/download/2.4/ProDOS_2_4.dsk_.zip)
 
 Enjoy.
 
